@@ -14,16 +14,22 @@
     <meta property="og:title" content="Mi Portafolio Web">
     <meta property="og:description" content="Proyectos de desarrollo web front-end con HTML, CSS y JavaScript.">
     <meta property="og:image" content="images/hero.jpg">
-    <meta property="og:url" content="https://mi-portafolio.vercel.app">
+    <meta property="og:url" content="https://lab16-portafoliooo.vercel.app">
     <meta property="og:type" content="website">
 
     <link rel="stylesheet" href="styles.css">
 
-    <!-- ⚠️ LAB 16 — PASO 3:
-         Este script se carga sin "defer", lo que BLOQUEA el renderizado
-         visual de la página mientras el navegador lo descarga y ejecuta.
-         Solución: agregar el atributo defer →  <script src="app.js" defer> -->
-    <script src="app.js"></script>
+    <!-- ✅ Script con defer: no bloquea el renderizado -->
+    <script src="app.js" defer></script>
+
+    <!-- ✅ Google tag (gtag.js) — GA4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("js", new Date());
+      gtag("config", "G-XXXXXXXXXX");
+    </script>
 </head>
 <body>
 
@@ -48,7 +54,7 @@
             porque es lo primero que el usuario ve.
     ══════════════════════════════════════════ -->
     <section id="inicio" class="hero">
-        <img src="images/hero.jpg" alt="Banner principal del portafolio" class="hero-bg">
+        <img src="images/hero.webp" alt="Banner principal del portafolio" class="hero-bg" width="1200" height="500" fetchpriority="high">
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <p class="hero-greeting">👋 Hola, soy</p>
@@ -74,7 +80,7 @@
             <div class="projects-grid">
 
                 <div class="project-card">
-                    <img src="images/proyecto1.jpg" alt="Proyecto 1 - Tienda Online">
+                    <img src="images/proyecto1.webp" loading="lazy" width="800" height="500" alt="Proyecto 1 - Tienda Online">
                     <div class="card-content">
                         <span class="badge">HTML / CSS</span>
                         <h3>Tienda Online</h3>
@@ -83,7 +89,7 @@
                 </div>
 
                 <div class="project-card">
-                    <img src="images/proyecto2.jpg" alt="Proyecto 2 - Dashboard Admin">
+                    <img src="images/proyecto2.webp" loading="lazy" width="800" height="500" alt="Proyecto 2 - Dashboard Admin">
                     <div class="card-content">
                         <span class="badge">JavaScript</span>
                         <h3>Dashboard Admin</h3>
@@ -92,7 +98,7 @@
                 </div>
 
                 <div class="project-card">
-                    <img src="images/proyecto3.jpg" alt="Proyecto 3 - Blog Personal">
+                    <img src="images/proyecto3.webp" loading="lazy" width="800" height="500" alt="Proyecto 3 - Blog Personal">
                     <div class="card-content">
                         <span class="badge">CSS Grid</span>
                         <h3>Blog Personal</h3>
@@ -114,7 +120,7 @@
         <div class="container about-grid">
 
             <div class="about-image">
-                <img src="images/perfil.jpg" alt="Foto de perfil">
+                <img src="images/perfil.webp" alt="Foto de perfil" loading="lazy" width="400" height="400">
             </div>
 
             <div class="about-text">
@@ -148,12 +154,11 @@
                 </div>
                 <div class="contact-item">
                     <span class="contact-icon">🐙</span>
-                    <span>github.com/carolreyes-debug
-</span>
+                    <span>github.com/carolreyes-debug</span>
                 </div>
                 <div class="contact-item">
                     <span class="contact-icon">🌐</span>
-                    <span>mi-portafolio.vercel.app</span>
+                    <span>lab16-portafoliooo.vercel.app</span>
                 </div>
             </div>
         </div>

@@ -272,6 +272,7 @@ nav.scrolled {
 .about-image img {
     width: 100%;
     max-width: 350px;
+    height: auto;
     border-radius: var(--radius);
     box-shadow: var(--shadow);
     display: block;
